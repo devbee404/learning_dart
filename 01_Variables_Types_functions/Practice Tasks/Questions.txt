@@ -1,0 +1,5 @@
+1.Write a function multiply(a, b) that returns the result of a * b.
+
+2.Ask the user for their age and print if they are an adult (18+) or minor.
+
+3.Create variables for a book: title, author, pages, and print a short summary.

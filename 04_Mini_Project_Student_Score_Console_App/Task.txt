@@ -1,0 +1,27 @@
+Mini Project: Student Score App (Console App)
+You’ll build a small program that:
+
+Takes a student’s name
+
+Accepts scores for 3 subjects
+
+Calculates the total and average
+
+Gives a grade based on the average
+
+OUTPUT:
+
+Enter your name:
+Yeasin
+
+Enter marks for Math:
+80
+Enter marks for Science:
+75
+Enter marks for English:
+90
+
+Student: Yeasin
+Total Marks: 245
+Average: 81.67
+Grade: A

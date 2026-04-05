@@ -1,0 +1,7 @@
+1.Ask the user for a number and print whether it's even or odd.
+
+2.Ask the user for a number and print the multiplication table from 1 to 10.
+
+3.Write a loop to print numbers from 10 down to 1.
+
+4.Use a switch to print a day name from a number (1 to 7).

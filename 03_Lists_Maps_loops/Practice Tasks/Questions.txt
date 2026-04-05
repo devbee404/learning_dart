@@ -1,0 +1,5 @@
+1.Create a list of your 5 favorite movies and print them with a loop.
+
+2.Create a map of a student with name, age, and grade, then print each.
+
+3.Loop through a list of numbers and print only even numbers.
